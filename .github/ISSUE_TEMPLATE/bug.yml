@@ -1,0 +1,26 @@
+name: Report a problem
+description: Did something not work the way you expected?
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What were you doing, what did you expect, and what happened instead? Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Your phone and its version
+      placeholder: For example, iPhone 14, iOS 18
+  - type: dropdown
+    id: opened-from
+    attributes:
+      label: How did you open the app?
+      options:
+        - From its icon on the Home Screen
+        - In the browser
+  - type: markdown
+    attributes:
+      value: Please don't share your TMDB key here, and cover it in any screenshot that shows it.
